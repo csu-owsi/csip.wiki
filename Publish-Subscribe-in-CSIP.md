@@ -1,5 +1,3 @@
-# Publish/Subscribe (PS) in CSIP
-
 Publish/Subscribe (PS) is an efficient mechanism for processing large volumes of CSIP requests as batch workloads. Instead of submitting requests directly to a model service, clients submit one or more standard CSIP JSON requests to a PS endpoint. The PS service queues and forwards these requests to the execution service based on current system load and resource availability.
 
 This approach maximizes throughput for high-volume workloads while improving resource utilization.
